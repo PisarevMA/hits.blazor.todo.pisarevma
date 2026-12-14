@@ -12,7 +12,6 @@
             <th>ИД</th>
             <th>Заголовок</th>
             <th>Описание</th>
-            <th>Описание</th>
             <th>Создано</th>
             <th>Завершено</th>
         </tr>
@@ -28,7 +27,7 @@
         {
             @foreach (var task in tasks)
             {
-                <tr>
+                <tr class="disabled">
                     <td>@task.Id</td>
                     <td>@task.Title</td>
                     <td>@task.Description</td>
